@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/bcgsc/tAMPer/blob/master/imgs/logo.png"/>
+  <img src="https://github.com/BirolLab/tAMPer/blob/master/imgs/logo.png"/>
 </p>
 
 # Structure-aware deep learning model for peptides toxicity prediction
@@ -20,7 +20,7 @@
 tAMPer is a multi-modal deep learning model that predicts peptide toxicity by integrating the underlying amino acid sequence composition and the predicted three-dimensional (3D) structure. tAMPer adopts a graph-based representation for peptides, encoding their ColabFold-predicted structures. The model extracts structural features using graph neural networks, and employs recurrent neural networks to capture sequential dependencies. The self-attention mechanism is utilized to integrate features from both modalities and weighs the contribution of each amino acid in predicting toxicity.
 
 <p align="center">
-  <img src="https://github.com/bcgsc/tAMPer/blob/master/imgs/tAMPer.png" />
+  <img src="https://github.com/BirolLab/tAMPer/blob/master/imgs/tAMPer.png" />
 </p>
 
 ## Files
@@ -46,7 +46,7 @@ The project contains the following files and directories:
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/bcgsc/tAMPer.git
+   git clone https://github.com/BirolLab/tAMPer.git
    ```
 2. Navigate to the project directory:
    ```bash
